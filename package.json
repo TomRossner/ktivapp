@@ -14,7 +14,7 @@
   "scripts": {
     "dev": "vite",
     "dist": "npm run clean:dist && npm run electron:dist",
-    "clean:dist": "rm -rf dist-electron",
+    "clean:dist": "node -e \"require('fs').rmSync('dist-electron',{recursive:true,force:true})\"",
     "build": "vite build",
     "preview": "vite preview",
     "electron": "electron .",
