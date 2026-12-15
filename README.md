@@ -62,7 +62,7 @@ This will create platform-specific installers in the `dist-electron` folder:
 ├── public/           # Static assets
 ├── dist/             # Production build output (generated)
 ├── dist-electron/    # Electron build output (generated)
-└── vite.config.js    # Vite configuration
+└── vite.config.mjs   # Vite configuration
 ```
 
 ## Scripts
