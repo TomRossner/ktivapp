@@ -4,7 +4,7 @@ A desktop transcription tool built with Electron, React, and Vite.
 
 ## Prerequisites
 
-- Node.js (v16 or higher)
+- Node.js (v18 or higher)
 - npm or yarn
 
 ## Installation
@@ -42,9 +42,9 @@ Build the React app for production:
 npm run build
 ```
 
-Build the Electron app (creates installers):
+Build the Electron app (removes the previous `dist-electron` output, then creates installers):
 ```bash
-npm run electron:dist
+npm run dist
 ```
 
 This will create platform-specific installers in the `dist-electron` folder:
@@ -71,13 +71,17 @@ This will create platform-specific installers in the `dist-electron` folder:
 - `npm run build` - Build React app for production
 - `npm run electron` - Start Electron (requires dev server running)
 - `npm run electron:dev` - Start both Vite and Electron together
-- `npm run electron:dist` - Build and package Electron app
+- `npm run dist` - Clean `dist-electron`, then build and package the Electron app
+- `npm run clean:dist` - Remove the `dist-electron` folder
+- `npm run electron:dist` - Build and package the Electron app (without cleaning first)
+- `npm run electron:pack` - Package the Electron app with electron-builder (without rebuilding the React app)
 - `npm run preview` - Preview production build
-- `npm test` - Run tests
+- `npm test` - Run tests with Vitest (no test files yet, so this currently exits with an error)
 
 ## Technologies
 
 - **Electron** - Desktop app framework
 - **React** - UI library
+- **TypeScript** - Typed JavaScript for the React source
 - **Vite** - Build tool and dev server
-- **Sass** - CSS preprocessing
+- **Tailwind CSS** - Utility-first styling
