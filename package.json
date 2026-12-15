@@ -59,16 +59,16 @@
     },
     "win": {
       "target": "nsis",
-      "icon": "public/logo512.png",
+      "icon": "public/logo1024.png",
       "artifactName": "${productName}-Setup-${version}.${ext}"
     },
     "mac": {
       "target": "dmg",
-      "icon": "public/logo512.png"
+      "icon": "public/logo-mac.png"
     },
     "linux": {
       "target": "AppImage",
-      "icon": "public/logo512.png"
+      "icon": "public/logo1024.png"
     }
   }
 }
